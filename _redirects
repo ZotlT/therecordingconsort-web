@@ -1,0 +1,8 @@
+# Cloudflare Pages redirects
+# Apex → www (opcional, activar cuando DNS esté configurado)
+# https://therecordingconsort.com/*  https://www.therecordingconsort.com/:splat  301
+
+# Redirect non-trailing-slash legal paths
+/legal/aviso-legal           /legal/aviso-legal/            301
+/legal/politica-cookies      /legal/politica-cookies/       301
+/legal                       /legal/                        301
